@@ -25,7 +25,9 @@ RunWisp is built and maintained by **[PoppyCake, s.r.o.](https://poppycake.eu)**
 
 ### What's here
 
-**[runwisp/runwisp](https://github.com/runwisp/runwisp)** — our flagship, and fully open source: a self-hosted replacement for `crond` **and** `supervisord`, with a web dashboard, terminal UI, REST API, live log streaming, and persistent run history. A control plane for watching and managing many daemons from one place is on the way.
+**[runwisp/runwisp](https://github.com/runwisp/runwisp)** — our flagship, and fully open source: a self-hosted replacement for `crond` **and** `supervisord`, with a web dashboard, terminal UI, REST API, live log streaming, and persistent run history.
+
+**[runwisp/station](https://github.com/runwisp/station)** — RunWisp Station, a self-hosted cron dashboard and job scheduler for many servers. The daemons dial out to it, so your servers need no open ports or SSH keys. Free to self-host, Fair Source.
 
 Docs live at **[docs.runwisp.com](https://docs.runwisp.com)**. Found a bug or have an idea? **[Open an issue](https://github.com/runwisp/runwisp/issues).**
 
